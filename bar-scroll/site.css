@@ -47,7 +47,6 @@ h2{font-size:clamp(2.45rem,4.35vw,3.8rem);margin-top:.65rem}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1rem,2.3vw,2.1rem)}
 .stage{display:flex;justify-content:center;align-items:center;width:100%;aspect-ratio:3/4.35;border-radius:1.3rem;background-color:var(--ground);background-image:radial-gradient(#00000019 .9px,transparent 1px);background-size:9px 9px}
 .stage img{height:auto;width:55.4%;max-width:87%;object-fit:contain;box-shadow:0 0 0 4px #0b0a0c,0 1.1rem 1.7rem #221c142b}
-.lemon img{width:67.8%}
 .mint{--ground:#c2e9da}
 .lemon{--ground:#ffe880}
 .lilac{--ground:#e0d6f9}
@@ -92,7 +91,6 @@ button:hover{background:#ffffff1f}
  .steps{gap:1.1rem}
  .stage{aspect-ratio:3/5}
  .stage img{height:auto;width:68%}
- .lemon img{width:79%}
 }
 @media(max-width:650px){
  .bar{gap:.9rem;padding-block:1.1rem}
@@ -100,7 +98,6 @@ button:hover{background:#ffffff1f}
  .steps{grid-template-columns:1fr;gap:2.4rem}
  .stage{aspect-ratio:auto;min-height:0;padding:2.3rem 0}
  .stage img{width:min(60%,13rem);height:auto}
- .stage.lemon img{width:min(71%,15rem)}
  .section-title{gap:1rem}
  h3{margin-top:1.45rem}
  .stats div{font-size:.87rem}
